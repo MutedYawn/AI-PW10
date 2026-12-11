@@ -86,4 +86,4 @@ def predict(image_path):
 
 
 if __name__ == "__main__":
-    predict("digit3.png")
+    predict("my_img.png")

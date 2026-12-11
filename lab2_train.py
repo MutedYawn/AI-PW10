@@ -46,7 +46,7 @@ criterion = nn.CrossEntropyLoss()
 # Виправлено: lr=0.001 замість 0.9, щоб модель стабільно навчалася
 optimizer = optim.Adam(model.parameters(), lr=0.001)
 
-num_epochs = 10
+num_epochs = 25
 start_time = time.time()  # Засікаємо час початку навчання
 
 for epoch in range(num_epochs):
